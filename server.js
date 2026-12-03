@@ -16,6 +16,7 @@ const allowedOrigins = [
   'https://sunny-pastelito-8843b7.netlify.app',
   'https://online-nfns.netlify.app',
   'https://online-gold-iota.vercel.app',
+  'https://gbengt.netlify.app',
    // add all your trusted frontends here
 ];
 
